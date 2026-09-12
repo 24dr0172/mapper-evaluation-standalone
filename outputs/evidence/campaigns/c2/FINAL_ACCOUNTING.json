@@ -1,0 +1,11 @@
+{
+  "arm_rows": 780,
+  "campaign": "C2 three-arm fair comparison",
+  "eligible_three_arm_units": 0,
+  "planned_units": 260,
+  "qualification": "The production process reached all units and failed in post-loop aggregation before production ledgers were written. The released rows are deterministic reconstructed records matching every journaled unit outcome; they are not represented as original persisted production rows.",
+  "record_origin": "deterministic_reconstruction_checked_against_append_only_journal",
+  "selection_failed_units": 260,
+  "terminal_scientific_result": "SELECTION_FAILED_IN_ALL_UNITS",
+  "unit_rows": 260
+}

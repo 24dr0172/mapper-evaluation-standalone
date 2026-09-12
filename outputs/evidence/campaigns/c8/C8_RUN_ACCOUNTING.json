@@ -1,0 +1,44 @@
+{
+  "attempted_constructions": 530,
+  "by_arm": {
+    "A_CIRCLE_GRID": {
+      "attempted": 500,
+      "status_counts": {
+        "coverage_gap": 11,
+        "fcm_non_convergence": 102,
+        "success": 387
+      },
+      "tier_a_eligible": 387,
+      "tier_a_exact_agreement": 315
+    },
+    "B_TRIPOD_AXIS3_REPLICATION": {
+      "attempted": 30,
+      "status_counts": {
+        "fcm_non_convergence": 9,
+        "success": 21
+      },
+      "tier_a_eligible": 21,
+      "tier_a_exact_agreement": 21
+    }
+  },
+  "campaign_id": "C8_FMAPPER_CIRCLE_GRID_AND_AXIS3_REPLICATION_2026-08-29",
+  "environment": {
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "sklearn": "1.9.0"
+  },
+  "execution_failed": 0,
+  "ids_exact_match": true,
+  "imputation_used": false,
+  "planned_constructions": 530,
+  "retries_performed": 0,
+  "run_id": "C8_CONF_001",
+  "status_counts": {
+    "coverage_gap": 11,
+    "fcm_non_convergence": 111,
+    "success": 408
+  },
+  "success": 408,
+  "total_runtime_seconds": 1535.297446643,
+  "typed_failures_retained": 122
+}

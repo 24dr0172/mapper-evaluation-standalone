@@ -1,0 +1,14 @@
+{
+  "manifest": {
+    "accounting_note": "Exactly one FMapper.fit_transform call per planned unit; no nested or wrapper Mapper construction occurs in this campaign, so attempts, operations, units and rows all equal 2.",
+    "attempted": 2,
+    "campaign_id": "C5_FMAPPER_TIER_A_2026-08-28",
+    "eligible_for_tier_a": 1,
+    "fmapper_fit_transform_calls": 2,
+    "plan_units": 2,
+    "result_rows": 2,
+    "run_id": "C5_FMAPPER_TIER_A_CONF_001",
+    "successful_constructions": 1,
+    "total_mapper_operations": 2
+  }
+}

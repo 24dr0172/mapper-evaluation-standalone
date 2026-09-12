@@ -1,0 +1,12 @@
+{
+  "campaign_manifest": {
+    "campaign_id": "C3_FMAPPER_AXIS2_COMPLETION_2026-08-27",
+    "run_id": "C3_FMAPPER_AXIS2_CONF_001"
+  },
+  "n_units": 525,
+  "status_counts": {
+    "coverage_gap": 5,
+    "fcm_non_convergence": 181,
+    "success": 339
+  }
+}

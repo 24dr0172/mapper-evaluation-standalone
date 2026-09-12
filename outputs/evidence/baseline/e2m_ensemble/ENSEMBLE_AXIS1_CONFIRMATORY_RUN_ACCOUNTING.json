@@ -1,0 +1,19 @@
+{
+  "attempted": 50,
+  "eligible": 21,
+  "execution_failed": 0,
+  "ids_exact_match": true,
+  "metric_estimand": "D_STAR_JACCARD_MEAN",
+  "output_inventory_conforms": true,
+  "output_inventory_report": {
+    "conforms": true,
+    "duplicate": [],
+    "extra": [],
+    "malformed": [],
+    "missing": []
+  },
+  "planned": 50,
+  "reconciliation": true,
+  "selection_failed": 29,
+  "success_ineligible_retained": 0
+}

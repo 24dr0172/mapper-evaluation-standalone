@@ -1,0 +1,17 @@
+{
+  "analysis_type": "retrospective_analysis_only",
+  "analyzed_units": 32,
+  "attempted_units": 32,
+  "campaign_id": "IV3_STABILITY_VS_FIDELITY",
+  "cells_per_stratum": 8,
+  "eligible_units": 32,
+  "failed_units": 0,
+  "ineligible_units": 0,
+  "joint_pair_row_count": 112,
+  "per_metric_index_row_count": 6,
+  "planned_units": 32,
+  "strata_count": 4,
+  "total_tie_ledger_row_count": 118,
+  "unattempted_units": 0,
+  "zero_imputation_count": 0
+}

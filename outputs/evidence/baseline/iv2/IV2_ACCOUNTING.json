@@ -1,0 +1,15 @@
+{
+  "campaign_id": "IV2_BENCHMARK_BRIDGE_CIRCLE_ANALYSIS_ONLY",
+  "n_complete_pairs_by_metric": {},
+  "n_fidelity_finite_W_1": 12,
+  "n_fidelity_finite_d_B": 12,
+  "n_identity_halt": 0,
+  "n_identity_pass": 12,
+  "n_mapper_constructions": 0,
+  "n_metric_recomputations": 0,
+  "n_planned": 12,
+  "n_quality_finite_davies_bouldin": 12,
+  "n_quality_finite_silhouette": 12,
+  "n_undefined_by_metric": {},
+  "n_zero_imputed": 0
+}

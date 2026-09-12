@@ -1,0 +1,26 @@
+{
+  "attempted": 12,
+  "digits_pca_artifact_sha256": "f74fb09f00f11a3420dfffd0d5292cfe59b5df8e38eedb9dc688e27217622e34",
+  "eligible": 9,
+  "execution_failed": 0,
+  "ia2_core_module_sha256_verified": true,
+  "ids_exact_match": true,
+  "n_appended_ids": 12,
+  "n_ledger_ids": 12,
+  "n_plan_ids": 12,
+  "n_started_ids": 12,
+  "no_pooling": true,
+  "output_inventory_conforms": true,
+  "output_inventory_report": {
+    "conforms": true,
+    "duplicate": [],
+    "extra": [],
+    "malformed": [],
+    "missing": []
+  },
+  "planned": 12,
+  "reconciliation": true,
+  "reconciliation_derived_from_disk_sets": true,
+  "success_ineligible_retained": 3,
+  "unclassified": 0
+}

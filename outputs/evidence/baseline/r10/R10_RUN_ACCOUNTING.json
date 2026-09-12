@@ -1,0 +1,28 @@
+{
+  "attempted": 282,
+  "campaign_id": "R10_STRUCTURAL_ROBUSTNESS-08-25",
+  "clean": {
+    "attempted": 42,
+    "eligible": 42,
+    "failed": 0,
+    "ineligible": 0
+  },
+  "eligible": 205,
+  "execution_failed": 47,
+  "journal": {
+    "n_accounting_written": 1,
+    "n_appended": 282,
+    "n_run_completed": 1,
+    "n_started": 282
+  },
+  "noisy": {
+    "attempted": 240,
+    "eligible": 163,
+    "failed": 47,
+    "ineligible": 30
+  },
+  "planned": 282,
+  "reconciliation": true,
+  "run_id": "R10_STRUCTURAL_ROBUSTNESS_UNIT_001",
+  "success_ineligible_retained": 30
+}

@@ -1,0 +1,26 @@
+{
+  "attempted": 3,
+  "circle_only": true,
+  "duplicate_ledger_ids": [],
+  "eligible": 3,
+  "execution_failed": 0,
+  "extra_unplanned_ids": [],
+  "ids_exact_match": true,
+  "journal_at_reconciliation": {
+    "n_appended": 3,
+    "n_started": 3
+  },
+  "missing_planned_ids": [],
+  "no_pooling": true,
+  "output_inventory_conforms": true,
+  "output_inventory_report": {
+    "conforms": true,
+    "duplicate": [],
+    "extra": [],
+    "malformed": [],
+    "missing": []
+  },
+  "planned": 3,
+  "reconciliation": true,
+  "success_ineligible_retained": 0
+}

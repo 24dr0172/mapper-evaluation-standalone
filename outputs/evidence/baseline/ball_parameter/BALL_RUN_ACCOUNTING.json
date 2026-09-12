@@ -1,0 +1,13 @@
+{
+  "artifact_type": "BALL_RUN_ACCOUNTING",
+  "attempted_count": 45,
+  "campaign_id": "BALL_IB4_II6_III5_EVALUATION",
+  "completed_count": 45,
+  "failed_count": 0,
+  "ledger_path": "BALL_CONSTRUCTION_LEDGER.jsonl",
+  "planned_count": 45,
+  "run_id": "BALL_IB4_II6_III5_UNIT_001",
+  "status_counts": {
+    "success": 45
+  }
+}

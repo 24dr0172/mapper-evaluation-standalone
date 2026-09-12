@@ -1,0 +1,2 @@
+{"dataset_id": "digits_1797x64_scaled16", "n_NA_distance": 0, "n_NA_quality": 0, "n_evaluated_pairs": 11, "p_value_reported": false, "quality_name": "silhouette_macro", "rank_vectors_identical": true, "spearman_primary_D_vs_Q": 0.6454545454545455, "undefined_reason": null}
+{"dataset_id": "digits_1797x64_scaled16", "n_NA_distance": 0, "n_NA_quality": 0, "n_evaluated_pairs": 11, "p_value_reported": false, "quality_name": "davies_bouldin_macro", "rank_vectors_identical": true, "spearman_primary_D_vs_Q": -0.6454545454545455, "undefined_reason": null}

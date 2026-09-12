@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "accounting_note": "Each result row is one frozen-cover construction. In addition the SEALED ConventionalMapper.fit_transform is called once per (replicate, cover level) purely to realize and freeze the clean interval endpoints; those clean-reference calls are counted separately and are NOT result rows.",
+    "attempted": 200,
+    "campaign_id": "C6A_CONVENTIONAL_SWISS_NOISE_X_COVER_2026-08-28",
+    "clean_reference_fit_transform_calls": 40,
+    "coverage_gap_rows": 160,
+    "eligible_distances": 40,
+    "frozen_cover_constructions": 200,
+    "plan_units": 200,
+    "primary_alpha_rows": 40,
+    "result_rows": 200,
+    "run_id": "C6A_CONF_001",
+    "successful_constructions": 40,
+    "total_mapper_operations": 240
+  },
+  "primary_estimand": {
+    "bootstrap_B": 20000,
+    "bootstrap_seed": 20260828,
+    "ci95_high": null,
+    "ci95_low": null,
+    "contrast_definition": "D_COMMON_ID(n=15,p=.30) - D_COMMON_ID(n=10,p=.30), paired within replicate",
+    "median_paired_contrast": null,
+    "n_complete_pairs": 0,
+    "n_incomplete_pairs": 20,
+    "preferred_direction": null,
+    "primary_alpha": 0.05,
+    "terminal_state": "PRIMARY_ESTIMAND_NOT_MEASURABLE"
+  }
+}

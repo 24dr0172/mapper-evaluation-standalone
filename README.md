@@ -1,4 +1,4 @@
-# Mapper Evaluation
+# A-three-axis-evaluation-of-mapper
 
 Code, numerical results, and figures for evaluating Mapper algorithms through
 stability, local cluster quality, and topological agreement.
@@ -62,4 +62,4 @@ distances require matching observation identities and a shared indexed cover.
 Graph and nerve homology are distinct outputs. Statistical conclusions apply
 to the stated finite experimental designs; retain failure and eligibility
 records when interpreting the numerical results.
-# A-three-axis-evaluation-of-mapper
+
